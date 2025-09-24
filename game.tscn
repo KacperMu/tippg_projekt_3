@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdrspubew2qfs"]
+
+[ext_resource type="Texture2D" uid="uid://cabc0yman8jf3" path="res://icon.svg" id="2_8eb4b"]
+[ext_resource type="Script" path="res://rotate.gd" id="2_svvql"]
+
+[node name="Game" type="Node2D"]
+
+[node name="S1" type="Sprite2D" parent="." node_paths=PackedStringArray("orientation")]
+position = Vector2(540, 360)
+texture = ExtResource("2_8eb4b")
+script = ExtResource("2_svvql")
+angle = 15.0
+orientation = NodePath(".")
+
+[node name="S2" type="Sprite2D" parent="." node_paths=PackedStringArray("orientation")]
+position = Vector2(540, 100)
+scale = Vector2(0.5, 0.25)
+texture = ExtResource("2_8eb4b")
+script = ExtResource("2_svvql")
+angle = 30.0
+orientation = NodePath("../S1")
+
+[node name="S3" type="Sprite2D" parent="." node_paths=PackedStringArray("orientation")]
+position = Vector2(540, 30)
+scale = Vector2(0.2, 0.1)
+texture = ExtResource("2_8eb4b")
+script = ExtResource("2_svvql")
+angle = 60.0
+orientation = NodePath("../S2")
